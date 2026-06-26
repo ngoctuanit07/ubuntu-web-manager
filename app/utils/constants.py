@@ -1,0 +1,5 @@
+"""Các hằng số hệ thống."""
+APP_NAME = "Ubuntu Web Manager"
+APP_VERSION = "1.0.0"
+AUTHOR = "Tuan Nguyen"
+GITHUB_REPO = "https://github.com/ngoctuanit07/ubuntu-web-manager"
